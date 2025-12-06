@@ -1,0 +1,11 @@
+body {
+    scroll-behavior: smooth;
+}
+
+h1, h2 {
+    font-weight: bold;
+}
+
+.progress-bar {
+    font-weight: bold;
+}
